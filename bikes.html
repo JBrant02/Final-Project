@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore common motorcycle types and use the bike finder to discover a style that interests you.">
+  <title>Throttle Life | Motorcycles</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <a class="logo" href="index.html"><span>THROTTLE</span> LIFE<span class="logo-dot">.</span></a>
+    <nav aria-label="Main navigation"><ul class="nav-list">
+      <li><a href="index.html">Home</a></li><li><a class="active" href="bikes.html">Motorcycles</a></li><li><a href="riding.html">Riding Guide</a></li><li><a href="maintenance.html">Maintenance</a></li>
+    </ul></nav>
+    <button class="theme-toggle" type="button" aria-label="Switch color theme">☾ <span>Dark mode</span></button>
+  </header>
+  <main id="main" class="page-main">
+    <section class="page-heading"><p class="eyebrow">01 / CHOOSE YOUR MACHINE</p><h1>Different bikes.<br><span>Different adventures.</span></h1><p>Motorcycles are designed for different riding experiences. Here are four popular categories to know.</p></section>
+    <section class="bike-grid">
+      <article class="bike-card"><img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&w=1000&q=85" alt="Sport motorcycle with an aerodynamic body"><div class="bike-info"><p class="card-number">01</p><h2>Sport</h2><p>Sportbikes are designed with performance-focused styling, responsive handling, and a forward-leaning riding position. They are often inspired by racing motorcycles.</p><span class="pill">Performance focused</span></div></article>
+      <article class="bike-card"><img src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=1000&q=85" alt="Motorcycle suited to relaxed road riding"><div class="bike-info"><p class="card-number">02</p><h2>Cruiser</h2><p>Cruisers usually have a lower seat, relaxed ergonomics, and classic styling. Many riders enjoy them for comfortable, steady trips.</p><span class="pill">Relaxed riding</span></div></article>
+      <article class="bike-card"><img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1000&q=85" alt="Motorcycle ready for a scenic outdoor trip"><div class="bike-info"><p class="card-number">03</p><h2>Adventure</h2><p>Adventure motorcycles are built for versatility. Their upright seating and adaptable design can suit paved roads and appropriate unpaved routes.</p><span class="pill">Versatile exploring</span></div></article>
+      <article class="bike-card"><img src="https://images.unsplash.com/photo-1591637333184-19aa84b3e01f?auto=format&fit=crop&w=1000&q=85" alt="Detailed view of a touring-style motorcycle"><div class="bike-info"><p class="card-number">04</p><h2>Touring</h2><p>Touring motorcycles focus on longer trips, often adding wind protection, storage, and comfort features for extended time on the road.</p><span class="pill">Long-distance comfort</span></div></article>
+    </section>
+
+    <section class="tool-panel" id="bike-finder">
+      <div><p class="eyebrow">INTERACTIVE TOOL</p><h2>Find a motorcycle style to explore.</h2><p>Choose the kind of riding experience that sounds interesting. This tool suggests a category to research—not a purchase recommendation.</p></div>
+      <form id="bike-form" class="interactive-form">
+        <label for="ride-style">What sounds most interesting?</label>
+        <select id="ride-style" name="ride-style" required>
+          <option value="">Choose an experience</option><option value="performance">Sporty performance and sharp handling</option><option value="relaxed">Relaxed cruising and classic style</option><option value="exploring">Exploring different kinds of roads</option><option value="distance">Long-distance comfort and storage</option>
+        </select>
+        <button class="button button-primary" type="submit">Find a style</button>
+      </form>
+      <p id="bike-result" class="result-message" role="status" aria-live="polite">Your result will appear here.</p>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="logo" href="index.html"><span>THROTTLE</span> LIFE<span class="logo-dot">.</span></a><p>A student-created hobby website about motorcycles.</p><p>Ride responsibly. Always follow local laws and training guidance.</p></footer>
+</body>
+</html>
